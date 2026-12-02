@@ -2,6 +2,23 @@
   "issues": [
     {
       "date": "2026-12-02",
+      "title": "Dalal Street extends losses as crude and US yields rise ahead of RBI policy",
+      "summary": "Nifty closes at 25,670 and Sensex at 83,630.69 as higher crude, rising US Treasury yields and RBI policy uncertainty weigh on sentiment. Includes sector performance, foreign flows and the macro policy watch.",
+      "tags": [
+        "India Markets",
+        "Nifty 50",
+        "Sensex",
+        "RBI MPC",
+        "Crude Oil",
+        "US Treasury Yields",
+        "IT Stocks",
+        "Foreign Flows",
+        "December 2026"
+      ],
+      "url": "issues/2026-12-02-market-wrap.html"
+    },
+    {
+      "date": "2026-12-02",
       "title": "RBI Policy Outlook: growth is strong, but inflation and oil are testing the balance",
       "summary": "A pre-decision outlook on the December 2–4 MPC meeting: repo-rate expectations, 7.9% GDP growth, rising CPI and WPI inflation, crude-oil volatility, the rupee and conditional forecasts for FY27–2027.",
       "tags": [
