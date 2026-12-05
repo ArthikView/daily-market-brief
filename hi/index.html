@@ -15,7 +15,17 @@ body{font-family:Arial,"Noto Sans Devanagari",sans-serif}.hero h1{font-family:Ge
 <div class="topline"><div class="wrap topinner"><span>स्वतंत्र बाजार एवं अर्थव्यवस्था प्रकाशन</span><span>हिंदी संस्करण · 5 दिसंबर 2026</span></div></div>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href="index.html"><span class="brand-mark">MB</span><span><strong>THE DAILY MARKET BRIEF</strong><small>बाजार · अर्थव्यवस्था · विश्लेषण</small></span></a>
-<nav><a href="#latest">ताज़ा लेख</a><a href="#topics">विषय</a><a href="#about">हमारे बारे में</a><a href="#contact">संपर्क</a><a class="lang-switch" href="../index.html" lang="en">English</a></nav>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="नेविगेशन खोलें" aria-expanded="false">☰</button>
+<nav id="mainNav">
+<a href="#latest">ताज़ा ब्रीफ</a>
+<a href="#topics">हमारी कवरेज</a>
+<a href="sections/indian-markets.html">भारतीय बाजार</a>
+<a href="sections/indian-economy-rbi.html">भारतीय अर्थव्यवस्था एवं RBI</a>
+<a href="sections/research.html">रिसर्च एवं विश्लेषण</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#contact">संपर्क</a>
+<a class="lang-switch" href="../index.html" lang="en">English</a>
+</nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow"><span class="live-dot"></span> आपका दैनिक बाजार मार्गदर्शक</div>
@@ -59,4 +69,25 @@ body{font-family:Arial,"Noto Sans Devanagari",sans-serif}.hero h1{font-family:Ge
 <section class="disclaimer wrap"><strong>महत्वपूर्ण सूचना:</strong> यह वेबसाइट शैक्षिक एवं सूचनात्मक उद्देश्य के लिए है। यहां दी गई सामग्री निवेश सलाह, प्रतिभूति खरीदने या बेचने की सिफारिश अथवा किसी वित्तीय उत्पाद का आग्रह नहीं है। बाजार में जोखिम होता है; निर्णय लेने से पहले मूल स्रोतों और उपयुक्त पंजीकृत विशेषज्ञों से परामर्श करें।</section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE DAILY MARKET BRIEF</strong><span>बाजार · अर्थव्यवस्था · विश्लेषण</span></div><div class="footer-author">प्रकाशन एवं संपादन: <strong>चंदन पाठक [ अर्थशास्त्री ]</strong><a href="mailto:finecworld@gmail.com">finecworld@gmail.com</a></div><div class="copyright">© 2026 · स्वतंत्र प्रकाशन</div></div></footer>
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  if(!toggle||!nav)return;
+  toggle.addEventListener('click',function(){
+    var opened=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',opened?'true':'false');
+    toggle.setAttribute('aria-label',opened?'नेविगेशन बंद करें':'नेविगेशन खोलें');
+    toggle.textContent=opened?'×':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','नेविगेशन खोलें');
+      toggle.textContent='☰';
+    });
+  });
+})();
+</script>
 </body></html>
