@@ -1,6 +1,24 @@
 {
   "issues": [
     {
+      "date": "2026-12-07",
+      "title": "IT-led rally lifts Nifty above 25,900 as Fed decision approaches",
+      "summary": "Indian equities extend gains on 7 December as IT shares lead. Nifty closes at 25,921.20 and Sensex at 84,478.13; the rupee strengthens while the RBI's 6% repo rate and the US Fed meeting remain key macro signals.",
+      "tags": [
+        "India Markets",
+        "Nifty 50",
+        "Sensex",
+        "IT Stocks",
+        "Rupee",
+        "USD-INR",
+        "RBI MPC",
+        "Repo Rate",
+        "US Federal Reserve",
+        "Market Close"
+      ],
+      "url": "issues/2026-12-07-market-wrap.html"
+    },
+    {
       "date": "2026-12-06",
       "title": "RBI’s rate shock meets the Fed test: five signals for Indian markets this week",
       "summary": "Sunday briefing: Friday's market close, RBI repo rate at 6%, FY27 growth and inflation outlook, weekly FII-DII flows and the US Fed decision and CPI among the key triggers for 7–11 December.",
