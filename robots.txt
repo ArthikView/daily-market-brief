@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://arthikview.github.io/daily-market-brief/sitemap.xml

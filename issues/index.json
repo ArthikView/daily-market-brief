@@ -1,6 +1,25 @@
 {
   "issues": [
     {
+      "date": "2026-12-09",
+      "title": "Markets edge higher as IT leads, but Fed uncertainty keeps investors cautious",
+      "summary": "Indian benchmarks ended slightly higher as IT and PSU banks supported the indices, but weak breadth and sector losses capped gains ahead of the US Fed decision.",
+      "tags": [
+        "India Markets",
+        "Nifty 50",
+        "Sensex",
+        "Bank Nifty",
+        "IT Stocks",
+        "PSU Banks",
+        "Market Breadth",
+        "Federal Reserve",
+        "FII Flows",
+        "DII Flows",
+        "Crude Oil"
+      ],
+      "url": "issues/2026-12-09-market-wrap.html"
+    },
+    {
       "date": "2026-12-08",
       "title": "Markets pause before the Fed: Nifty holds 25,935 as Sensex slips",
       "summary": "Indian benchmarks ended mixed on 8 December after profit booking erased early gains. Nifty closed at 25,935.35 and Sensex at 84,406.94; crude below $90 and the Fed decision remain in focus.",
