@@ -2,6 +2,24 @@
   "issues": [
     {
       "date": "2026-12-14",
+      "title": "Nifty ends almost flat at 25,931 as inflation data delivers a mixed message",
+      "summary": "The 14 December session saw Nifty gain 0.04% and Sensex close nearly unchanged. November CPI rose to 6.17% after market hours, while WPI eased to 11.92%. Detailed review of breadth, sectors, rupee, crude oil and RBI implications.",
+      "tags": [
+        "India Markets",
+        "Market Close",
+        "Nifty 50",
+        "Sensex",
+        "CPI Inflation",
+        "WPI Inflation",
+        "RBI",
+        "Rupee",
+        "Crude Oil",
+        "Sector Analysis"
+      ],
+      "url": "issues/2026-12-14-market-close-cpi-wpi.html"
+    },
+    {
+      "date": "2026-12-14",
       "title": "India’s inflation warning: CPI climbs to 6.17% as food prices rise 9.04%, while wholesale inflation cools",
       "summary": "November retail CPI crossed the RBI's 6% upper tolerance level, food inflation rose to 9.04%, while WPI eased to 11.92%. Detailed analysis of food prices, household purchasing power, producer costs, RBI policy and the market session.",
       "tags": [
