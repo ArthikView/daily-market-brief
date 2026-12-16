@@ -1,6 +1,25 @@
 {
   "issues": [
     {
+      "date": "2026-12-16",
+      "title": "Nifty falls below 25,700 as IT and financial stocks lead broad market sell-off",
+      "summary": "Nifty fell 0.90% to 25,666.70 and Sensex declined 1.09% to 83,537.32. Fourteen of sixteen major sectors fell as global rate concerns, technology weakness and microfinance-related credit worries weighed on sentiment.",
+      "tags": [
+        "India Markets",
+        "Market Close",
+        "Nifty 50",
+        "Sensex",
+        "IT Stocks",
+        "Banking",
+        "Microfinance",
+        "Rupee",
+        "Crude Oil",
+        "Inflation",
+        "Global Markets"
+      ],
+      "url": "issues/2026-12-16-market-selloff-it-banks.html"
+    },
+    {
       "date": "2026-12-15",
       "title": "Nifty slips 0.12% as markets weigh India-US trade deal against inflation risks",
       "summary": "Nifty fell 0.12% to 25,900.60 and Sensex declined 0.17% to 84,459.91. Export-linked shares and the rupee found support after the interim India-US trade agreement, but persistent inflation and weak breadth kept investors cautious.",
