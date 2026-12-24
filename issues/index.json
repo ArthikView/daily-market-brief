@@ -1,6 +1,24 @@
 {
   "issues": [
     {
+      "date": "2026-12-24",
+      "title": "Christmas Eve sell-off: Sensex sheds 786 points, Nifty closes at 25,280",
+      "summary": "Sensex falls 786.13 points (0.95%) to 82,179.20 and Nifty drops 245.60 points (0.96%) to 25,280.40. IT and FMCG decline around 2%; Brent stays near $90, while bond markets face a ₹33,000-crore auction and tight liquidity. Gold gains as the dollar eases.",
+      "tags": [
+        "India Markets",
+        "Market Close",
+        "Sensex",
+        "Nifty",
+        "Crude Oil",
+        "Government Bonds",
+        "Rupee",
+        "Gold",
+        "US Inflation",
+        "Global Macro"
+      ],
+      "url": "issues/2026-12-24-christmas-eve-market-selloff.html"
+    },
+    {
       "date": "2026-12-23",
       "title": "Rupee edges to 92.845 as oil cools; Dalal Street searches for footing",
       "summary": "Rupee closes at ₹92.845 per dollar after briefly touching 93; Brent eases towards $90.66. Indian equities recover from a weak open to near-flat intraday levels, while the 10-year government yield remains around 7.28%. Intraday index figures are clearly separated from unverified closing data.",
