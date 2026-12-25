@@ -20,7 +20,7 @@ Public website: https://arthikview.github.io/daily-market-brief/
 - `issues/index.json` — canonical English article index
 - `hi/issues/index.json` — Hindi archive index, aligned by date and article slug
 - `styles.css` — shared design system
-- `app.js`, `archive.js`, `directory.js` — homepage, archive and topic-list rendering
+- `app.js`, `archive.js`, `directory.js`, `hi-home.js` — English/Hindi homepage, archive and topic-list rendering
 - `sw.js`, `pwa.js`, `manifest.json` — PWA/offline and OneSignal web-push setup
 - `sitemap.xml` and `robots.txt` — search-engine discovery
 
