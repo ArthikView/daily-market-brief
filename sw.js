@@ -3,7 +3,7 @@
    offline caching and push notifications do not compete for registration. */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_NAME = "arthik-view-shell-v7";
+const CACHE_NAME = "arthik-view-shell-v8";
 const BASE_PATH = new URL("./", self.registration.scope).pathname;
 const APP_SHELL = [
   BASE_PATH,
@@ -13,6 +13,11 @@ const APP_SHELL = [
   BASE_PATH + "pwa.js",
   BASE_PATH + "manifest.json",
   BASE_PATH + "issues/index.json",
+  BASE_PATH + "hi/issues/index.json",
+  BASE_PATH + "archive.html",
+  BASE_PATH + "hi/archive.html",
+  BASE_PATH + "archive.js",
+  BASE_PATH + "directory.js",
   BASE_PATH + "assets/favicon.svg",
   BASE_PATH + "assets/app-icon.svg",
   BASE_PATH + "offline.html"
@@ -57,20 +62,6 @@ self.addEventListener("fetch", event => {
 
   // Always refresh the archive index from the network first. A stale cached
   // index can otherwise hide newly published editions in the installed PWA.
-  if (url.pathname.endsWith("/issues/index.json")) {
-    event.respondWith(
-      fetch(request, { cache: "no-store" }).then(response => {
-        if (response && response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(request, copy));
-        }
-        return response;
-      }).catch(async () => (await caches.match(request)))
-    );
-    return;
-  }
-
-  // Keep archive metadata fresh in installed PWAs.
   if (url.pathname.endsWith("/issues/index.json")) {
     event.respondWith(
       fetch(request, { cache: "no-store" }).then(response => {
