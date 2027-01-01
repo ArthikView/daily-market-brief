@@ -3,13 +3,14 @@
    offline caching and push notifications do not compete for registration. */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
-const CACHE_NAME = "arthik-view-shell-v9";
+const CACHE_NAME = "arthik-view-shell-v10";
 const BASE_PATH = new URL("./", self.registration.scope).pathname;
 const APP_SHELL = [
   BASE_PATH,
   BASE_PATH + "index.html",
   BASE_PATH + "styles.css",
   BASE_PATH + "app.js",
+  BASE_PATH + "reader-tools.js",
   BASE_PATH + "pwa.js",
   BASE_PATH + "manifest.json",
   BASE_PATH + "issues/index.json",
